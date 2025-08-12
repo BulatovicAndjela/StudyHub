@@ -59,5 +59,4 @@ public class JsonRepositoryBase<T>(string fileName) where T : IIdentity
         if (items.Count == 0) return 1;
         return items.Max(i => i.Id) + 1;
     }
-
 }

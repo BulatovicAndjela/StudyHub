@@ -2,22 +2,33 @@
   {
     "Id": 1,
     "Language": 1,
-    "Date": "2025-08-07T05:47:01.0564006+02:00",
+    "Date": "2025-08-10T05:13:19.2061155+02:00",
     "Level": "A1",
-    "Capacity": 50
+    "Capacity": 50,
+    "Professor": 1
   },
   {
     "Id": 2,
     "Language": 2,
-    "Date": "2025-08-08T05:47:01.056467+02:00",
+    "Date": "2025-08-11T05:13:19.2064196+02:00",
     "Level": "B1",
-    "Capacity": 60
+    "Capacity": 60,
+    "Professor": 1
   },
   {
     "Id": 3,
     "Language": 3,
-    "Date": "2025-08-09T05:47:01.0564706+02:00",
+    "Date": "2025-08-12T05:13:19.2064304+02:00",
     "Level": "C1",
-    "Capacity": 70
+    "Capacity": 70,
+    "Professor": 2
+  },
+  {
+    "Id": 4,
+    "Language": 1,
+    "Date": "2025-08-07T01:00:00",
+    "Level": "A2",
+    "Capacity": 100,
+    "Professor": 1
   }
 ]

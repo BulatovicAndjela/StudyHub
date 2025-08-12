@@ -1,0 +1,308 @@
+[
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-11T04:53:01.191463+02:00",
+    "Id": 1,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-11T04:53:01.1391393+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-11T04:53:21.9585367+02:00",
+    "Id": 2,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-11T04:53:21.9188499+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-11T04:55:12.8360381+02:00",
+    "Id": 3,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-11T04:55:12.7651678+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T02:24:04.5858901+02:00",
+    "Id": 4,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T02:24:04.490501+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T03:16:37.8763626+02:00",
+    "Id": 5,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T03:16:37.7794035+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T03:24:34.5634341+02:00",
+    "Id": 6,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T03:24:34.4826744+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T03:28:14.0377042+02:00",
+    "Id": 7,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T03:28:13.9801843+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T03:31:31.0529451+02:00",
+    "Id": 8,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T03:31:30.9972786+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T03:43:38.7864026+02:00",
+    "Id": 9,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T03:43:38.7186332+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T03:44:16.8148744+02:00",
+    "Id": 10,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T03:44:16.7544831+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T04:12:03.2278946+02:00",
+    "Id": 11,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T04:12:03.1630083+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T04:20:36.4469794+02:00",
+    "Id": 12,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T04:20:36.4045462+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T04:21:22.0525449+02:00",
+    "Id": 13,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T04:21:22.0115422+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T04:23:52.6469423+02:00",
+    "Id": 14,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T04:23:52.602336+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T04:24:19.5618699+02:00",
+    "Id": 15,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T04:24:19.5108953+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T04:25:14.6195808+02:00",
+    "Id": 16,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T04:25:14.5791754+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T04:25:25.6053962+02:00",
+    "Id": 17,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T04:25:25.4819152+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  },
+  {
+    "Languages": [
+      1,
+      2,
+      3
+    ],
+    "HiringDate": "2025-08-12T04:27:14.9592396+02:00",
+    "Id": 18,
+    "Name": "Prof",
+    "LastName": "Prof",
+    "IsMale": true,
+    "DateOfBirth": "2025-08-12T04:27:14.9111956+02:00",
+    "PhoneNumber": "213123",
+    "Email": "bb@gmail.com",
+    "Password": "1234567890",
+    "UserRole": "Professor"
+  }
+]
